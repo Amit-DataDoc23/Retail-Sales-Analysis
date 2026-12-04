@@ -36,6 +36,7 @@ This project analyses retail transaction data to answer common business question
 ## Dataset
 
 The table `retail_sales` contains **2,000 raw records**. After cleaning, **1,987 records** remain, covering January 2022 to December 2023 across three categories: Electronics, Beauty and Clothing.
+Source: SkillCourse
 
 | Column | Data Type | Description |
 |---|---|---|
